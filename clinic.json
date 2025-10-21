@@ -1,0 +1,33 @@
+{
+    "patients": [
+        {
+            "id": 1,
+            "name": "Иванов И.И.",
+            "age": 30,
+            "phone": "89001234567"
+        }
+    ],
+    "doctors": [
+        {
+            "id": 1,
+            "name": "Петров П.П.",
+            "specialization": "терапевт"
+        }
+    ],
+    "appointments": [
+        {
+            "id": 1,
+            "patient_id": 1,
+            "doctor_id": 1,
+            "date_time": "2025-10-21T23:47:00.026943"
+        }
+    ],
+    "records": [
+        {
+            "id": 1,
+            "patient_id": 1,
+            "diagnosis": "ОРВИ",
+            "treatment": "чай, отдых, постельный режим"
+        }
+    ]
+}

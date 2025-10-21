@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<clinic><patients><item><id>1</id><name>Иванов И.И.</name><age>30</age><phone>89001234567</phone></item></patients><doctors><item><id>1</id><name>Петров П.П.</name><specialization>терапевт</specialization></item></doctors><appointments><item><id>1</id><patient_id>1</patient_id><doctor_id>1</doctor_id><date_time>2025-10-21T23:47:00.026943</date_time></item></appointments><records><item><id>1</id><patient_id>1</patient_id><diagnosis>ОРВИ</diagnosis><treatment>чай, отдых, постельный режим</treatment></item></records></clinic>
